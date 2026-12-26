@@ -125,6 +125,7 @@ class _LoopScheduler:
 
     gc_controller = None
     scala_prefill_graph = None
+    sort_running_longest_kv_first = Scheduler.sort_running_longest_kv_first
     event_loop_overlap = Scheduler.event_loop_overlap
     event_loop_normal = Scheduler.event_loop_normal
     should_process_last_batch_early = Scheduler.should_process_last_batch_early
